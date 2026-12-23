@@ -1,0 +1,16 @@
+
+=== PERFECT SEASON FINDER ===
+Valid readings: 288 | Destinations: 8 | Monthly scores: 96
+Preference: 23 C, rainfall penalty threshold 150 mm
+destination month_name  temperature_c  rainfall_mm  suitability_score
+  Bengaluru   February           22.2          6.1               95.3
+      Delhi      March           22.4         12.0               94.4
+        Goa    January           25.4          1.0               90.3
+     Jaipur   November           21.8          5.4               93.6
+      Kochi    January           26.4         19.2               81.3
+     Manali       June           18.9         66.0               65.9
+     Mumbai    January           23.8          1.0               96.5
+       Ooty      March           17.3         20.2               71.7
+
+Saved three charts and two CSV summaries in /workspace/scratch/f5fdc7e0316d/Perfect_Season_Finder/outputs
+Synthetic teaching dataset only; not a weather forecast or actual climate observations.
